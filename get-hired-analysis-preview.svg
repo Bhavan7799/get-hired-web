@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" fill="none">
+  <rect width="1200" height="680" rx="28" fill="#F3F0FF"/>
+  <rect x="62" y="58" width="1076" height="564" rx="18" fill="#fff" stroke="#E2DFEB"/>
+  <path d="M80 58h1040a18 18 0 0 1 18 18v48H62V76a18 18 0 0 1 18-18Z" fill="#FBFAFD"/>
+  <circle cx="95" cy="92" r="6" fill="#F39B9B"/>
+  <circle cx="117" cy="92" r="6" fill="#F2C66D"/>
+  <circle cx="139" cy="92" r="6" fill="#76C9A6"/>
+  <text x="180" y="97" fill="#69647B" font-family="Arial, sans-serif" font-size="12">Resume review · Example analysis</text>
+  <path d="M62 124h1076" stroke="#E9E6EF" stroke-width="2"/>
+  <rect x="91" y="158" width="460" height="432" rx="11" fill="#F8F7FA"/>
+  <rect x="126" y="176" width="390" height="396" rx="4" fill="#fff" stroke="#E7E4EC"/>
+  <text x="156" y="219" fill="#211D32" font-family="Arial, sans-serif" font-size="24" font-weight="700">Taylor Morgan</text>
+  <text x="156" y="244" fill="#6246EA" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">MARKETING SPECIALIST</text>
+  <text x="156" y="264" fill="#898497" font-family="Arial, sans-serif" font-size="10">Fictional candidate · Example resume</text>
+  <path d="M156 281h329" stroke="#E6E3EC"/>
+  <text x="156" y="308" fill="#3E3956" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">PROFESSIONAL SUMMARY</text>
+  <rect x="156" y="323" width="304" height="5" rx="2.5" fill="#D8D5E0"/>
+  <rect x="156" y="335" width="325" height="5" rx="2.5" fill="#E6E4EB"/>
+  <rect x="156" y="347" width="287" height="5" rx="2.5" fill="#E6E4EB"/>
+  <text x="156" y="379" fill="#3E3956" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">EXPERIENCE</text>
+  <text x="156" y="401" fill="#504B63" font-family="Arial, sans-serif" font-size="10" font-weight="700">Marketing Coordinator · Example Studio</text>
+  <rect x="156" y="413" width="325" height="5" rx="2.5" fill="#E6E4EB"/>
+  <rect x="156" y="425" width="304" height="5" rx="2.5" fill="#E6E4EB"/>
+  <rect x="156" y="437" width="281" height="5" rx="2.5" fill="#E6E4EB"/>
+  <text x="156" y="469" fill="#3E3956" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">SKILLS</text>
+  <rect x="156" y="484" width="325" height="5" rx="2.5" fill="#D8D5E0"/>
+  <rect x="156" y="496" width="290" height="5" rx="2.5" fill="#E6E4EB"/>
+  <text x="608" y="184" fill="#514B66" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing=".8">EXAMPLE ANALYSIS</text>
+  <text x="608" y="216" fill="#211D32" font-family="Arial, sans-serif" font-size="22" font-weight="700">Ideas to strengthen</text>
+  <text x="608" y="240" fill="#827D91" font-family="Arial, sans-serif" font-size="12">Illustrative feedback only · not a hiring assessment</text>
+  <rect x="608" y="265" width="488" height="84" rx="12" fill="#fff" stroke="#E5E2EC"/>
+  <circle cx="638" cy="296" r="14" fill="#F0EDFF"/>
+  <path d="M634 296h8M638 292v8" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="665" y="292" fill="#302B47" font-family="Arial, sans-serif" font-size="13" font-weight="700">Add measurable achievements</text>
+  <text x="665" y="314" fill="#827D91" font-family="Arial, sans-serif" font-size="11">Show the result behind your responsibilities.</text>
+  <rect x="608" y="365" width="488" height="84" rx="12" fill="#fff" stroke="#E5E2EC"/>
+  <circle cx="638" cy="396" r="14" fill="#F0EDFF"/>
+  <path d="M634 396h8M638 392v8" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="665" y="392" fill="#302B47" font-family="Arial, sans-serif" font-size="13" font-weight="700">Improve the professional summary</text>
+  <text x="665" y="414" fill="#827D91" font-family="Arial, sans-serif" font-size="11">Make your role and strengths easy to understand.</text>
+  <rect x="608" y="465" width="488" height="105" rx="12" fill="#fff" stroke="#E5E2EC"/>
+  <circle cx="638" cy="496" r="14" fill="#F0EDFF"/>
+  <path d="M634 496h8M638 492v8" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="665" y="492" fill="#302B47" font-family="Arial, sans-serif" font-size="13" font-weight="700">Review job-description keywords</text>
+  <text x="665" y="514" fill="#827D91" font-family="Arial, sans-serif" font-size="11">Check whether relevant skills appear in your resume.</text>
+  <rect x="665" y="531" width="74" height="21" rx="10.5" fill="#F0EDFF"/>
+  <rect x="747" y="531" width="81" height="21" rx="10.5" fill="#F0EDFF"/>
+  <rect x="836" y="531" width="94" height="21" rx="10.5" fill="#F0EDFF"/>
+  <text x="680" y="545" fill="#5943C3" font-family="Arial, sans-serif" font-size="9" font-weight="700">Research</text>
+  <text x="761" y="545" fill="#5943C3" font-family="Arial, sans-serif" font-size="9" font-weight="700">Strategy</text>
+  <text x="851" y="545" fill="#5943C3" font-family="Arial, sans-serif" font-size="9" font-weight="700">Analytics</text>
+</svg>

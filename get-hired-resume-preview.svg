@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="780" viewBox="0 0 1380 780" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="1260" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F7FF"/>
+      <stop offset="1" stop-color="#E9E6FF"/>
+    </linearGradient>
+    <filter id="shadow" x="70" y="52" width="1240" height="680" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0 0.24 0 0 0 0.14 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1380" height="780" rx="32" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="108" y="84" width="1164" height="600" rx="20" fill="#fff"/>
+    <path d="M128 84h1124a20 20 0 0 1 20 20v49H108v-49a20 20 0 0 1 20-20Z" fill="#FCFCFE"/>
+    <path d="M108 153h1164" stroke="#E9E7F1" stroke-width="2"/>
+    <circle cx="139" cy="118" r="6" fill="#F39B9B"/>
+    <circle cx="161" cy="118" r="6" fill="#F2C66D"/>
+    <circle cx="183" cy="118" r="6" fill="#76C9A6"/>
+    <path d="M222 118h176" stroke="#E5E2EC" stroke-width="7" stroke-linecap="round"/>
+    <rect x="1140" y="100" width="96" height="34" rx="17" fill="#F1EDFF"/>
+    <circle cx="1160" cy="117" r="6" fill="#6246EA"/>
+    <path d="M1175 117h43" stroke="#A49ABF" stroke-width="5" stroke-linecap="round"/>
+    <rect x="133" y="177" width="250" height="473" rx="12" fill="#F9F8FC"/>
+    <text x="159" y="210" fill="#292443" font-family="Arial, sans-serif" font-size="15" font-weight="700">RESUME EDITOR</text>
+    <rect x="158" y="231" width="198" height="50" rx="9" fill="#fff" stroke="#E7E4EF"/>
+    <circle cx="178" cy="256" r="9" fill="#E8E2FF"/>
+    <path d="M174 256h8M178 252v8" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+    <text x="197" y="253" fill="#3E3956" font-family="Arial, sans-serif" font-size="12" font-weight="700">Personal information</text>
+    <text x="197" y="269" fill="#9A96A9" font-family="Arial, sans-serif" font-size="10">Name, email, location</text>
+    <rect x="158" y="291" width="198" height="50" rx="9" fill="#fff" stroke="#E7E4EF"/>
+    <circle cx="178" cy="316" r="9" fill="#E8E2FF"/>
+    <path d="M174 316h8" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+    <text x="197" y="313" fill="#3E3956" font-family="Arial, sans-serif" font-size="12" font-weight="700">Professional summary</text>
+    <text x="197" y="329" fill="#9A96A9" font-family="Arial, sans-serif" font-size="10">A clear career introduction</text>
+    <rect x="158" y="351" width="198" height="50" rx="9" fill="#fff" stroke="#E7E4EF"/>
+    <circle cx="178" cy="376" r="9" fill="#E8E2FF"/>
+    <path d="M174 376h8" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+    <text x="197" y="373" fill="#3E3956" font-family="Arial, sans-serif" font-size="12" font-weight="700">Work experience</text>
+    <text x="197" y="389" fill="#9A96A9" font-family="Arial, sans-serif" font-size="10">Roles and achievements</text>
+    <rect x="158" y="411" width="198" height="50" rx="9" fill="#fff" stroke="#E7E4EF"/>
+    <circle cx="178" cy="436" r="9" fill="#E8E2FF"/>
+    <path d="M174 436h8" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+    <text x="197" y="433" fill="#3E3956" font-family="Arial, sans-serif" font-size="12" font-weight="700">Education &amp; skills</text>
+    <text x="197" y="449" fill="#9A96A9" font-family="Arial, sans-serif" font-size="10">Add your qualifications</text>
+    <text x="158" y="499" fill="#777288" font-family="Arial, sans-serif" font-size="10" font-weight="700">CHOOSE A TEMPLATE</text>
+    <rect x="158" y="514" width="56" height="80" rx="5" fill="#fff" stroke="#6246EA" stroke-width="2"/>
+    <rect x="166" y="524" width="28" height="4" rx="2" fill="#6246EA"/>
+    <rect x="166" y="535" width="40" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="166" y="543" width="34" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="166" y="557" width="40" height="3" rx="1.5" fill="#CBC7D8"/>
+    <rect x="166" y="565" width="34" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="225" y="514" width="56" height="80" rx="5" fill="#fff" stroke="#E7E4EF"/>
+    <rect x="233" y="524" width="40" height="4" rx="2" fill="#D9D5E4"/>
+    <rect x="233" y="535" width="36" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="233" y="543" width="40" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="233" y="557" width="36" height="3" rx="1.5" fill="#CBC7D8"/>
+    <rect x="233" y="565" width="32" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="292" y="514" width="56" height="80" rx="5" fill="#fff" stroke="#E7E4EF"/>
+    <rect x="300" y="524" width="36" height="4" rx="2" fill="#D9D5E4"/>
+    <rect x="300" y="535" width="40" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="300" y="543" width="34" height="3" rx="1.5" fill="#E1DFE8"/>
+    <rect x="416" y="176" width="494" height="474" rx="12" fill="#F0EFF5"/>
+    <rect x="458" y="190" width="410" height="443" rx="4" fill="#fff" filter="url(#shadow)"/>
+    <text x="494" y="237" fill="#211D32" font-family="Arial, sans-serif" font-size="23" font-weight="700">Jordan Lee</text>
+    <text x="494" y="260" fill="#6246EA" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">PRODUCT DESIGNER</text>
+    <text x="494" y="279" fill="#888497" font-family="Arial, sans-serif" font-size="9">Fictional candidate · Portland, OR · jordan.lee@example.com</text>
+    <path d="M494 295h338" stroke="#E8E6ED"/>
+    <text x="494" y="320" fill="#3E3956" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">PROFESSIONAL SUMMARY</text>
+    <rect x="494" y="332" width="300" height="5" rx="2.5" fill="#D9D6E1"/>
+    <rect x="494" y="344" width="322" height="5" rx="2.5" fill="#E6E4EB"/>
+    <rect x="494" y="356" width="276" height="5" rx="2.5" fill="#E6E4EB"/>
+    <text x="494" y="386" fill="#3E3956" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">WORK EXPERIENCE</text>
+    <text x="494" y="405" fill="#504B63" font-family="Arial, sans-serif" font-size="10" font-weight="700">Product Designer · Example Studio</text>
+    <rect x="494" y="416" width="322" height="5" rx="2.5" fill="#E6E4EB"/>
+    <rect x="494" y="428" width="300" height="5" rx="2.5" fill="#E6E4EB"/>
+    <rect x="494" y="440" width="286" height="5" rx="2.5" fill="#E6E4EB"/>
+    <text x="494" y="470" fill="#504B63" font-family="Arial, sans-serif" font-size="10" font-weight="700">UX Designer · Example Co.</text>
+    <rect x="494" y="481" width="322" height="5" rx="2.5" fill="#E6E4EB"/>
+    <rect x="494" y="493" width="294" height="5" rx="2.5" fill="#E6E4EB"/>
+    <text x="494" y="527" fill="#3E3956" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">EDUCATION &amp; SKILLS</text>
+    <rect x="494" y="540" width="300" height="5" rx="2.5" fill="#D9D6E1"/>
+    <rect x="494" y="552" width="322" height="5" rx="2.5" fill="#E6E4EB"/>
+    <rect x="494" y="568" width="78" height="18" rx="9" fill="#F0EDFF"/>
+    <rect x="581" y="568" width="69" height="18" rx="9" fill="#F0EDFF"/>
+    <rect x="659" y="568" width="83" height="18" rx="9" fill="#F0EDFF"/>
+    <text x="1117" y="201" fill="#4B4660" font-family="Arial, sans-serif" font-size="11" font-weight="700">EXAMPLE ANALYSIS</text>
+    <rect x="934" y="216" width="305" height="190" rx="13" fill="#fff" stroke="#E7E4EF"/>
+    <circle cx="964" cy="250" r="15" fill="#F0EDFF"/>
+    <path d="M959 250h10M964 245v10" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+    <text x="990" y="247" fill="#292443" font-family="Arial, sans-serif" font-size="12" font-weight="700">Add measurable results</text>
+    <text x="990" y="265" fill="#888497" font-family="Arial, sans-serif" font-size="10">Show the outcome of your work.</text>
+    <path d="M952 284h270" stroke="#EEEAF4"/>
+    <circle cx="964" cy="317" r="15" fill="#F0EDFF"/>
+    <path d="M959 317h10M964 312v10" stroke="#6246EA" stroke-width="2" stroke-linecap="round"/>
+    <text x="990" y="314" fill="#292443" font-family="Arial, sans-serif" font-size="12" font-weight="700">Review relevant skills</text>
+    <text x="990" y="332" fill="#888497" font-family="Arial, sans-serif" font-size="10">Compare with the job description.</text>
+    <rect x="934" y="423" width="305" height="166" rx="13" fill="#fff" stroke="#E7E4EF"/>
+    <text x="958" y="455" fill="#292443" font-family="Arial, sans-serif" font-size="12" font-weight="700">Example job-description keywords</text>
+    <rect x="958" y="471" width="87" height="25" rx="12.5" fill="#F0EDFF"/>
+    <rect x="1052" y="471" width="72" height="25" rx="12.5" fill="#F0EDFF"/>
+    <rect x="1131" y="471" width="82" height="25" rx="12.5" fill="#F0EDFF"/>
+    <text x="971" y="488" fill="#5A45C5" font-family="Arial, sans-serif" font-size="9" font-weight="700">Research</text>
+    <text x="1065" y="488" fill="#5A45C5" font-family="Arial, sans-serif" font-size="9" font-weight="700">Strategy</text>
+    <text x="1142" y="488" fill="#5A45C5" font-family="Arial, sans-serif" font-size="9" font-weight="700">Prototyping</text>
+    <rect x="958" y="519" width="230" height="5" rx="2.5" fill="#E6E4EB"/>
+    <rect x="958" y="532" width="198" height="5" rx="2.5" fill="#E6E4EB"/>
+    <rect x="958" y="545" width="214" height="5" rx="2.5" fill="#E6E4EB"/>
+  </g>
+  <rect x="1022" y="624" width="212" height="48" rx="24" fill="#fff" stroke="#DCD7F1"/>
+  <circle cx="1046" cy="648" r="8" fill="#6246EA"/>
+  <text x="1064" y="652" fill="#302B47" font-family="Arial, sans-serif" font-size="12" font-weight="700">Example analysis</text>
+</svg>
